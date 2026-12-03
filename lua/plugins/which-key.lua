@@ -43,6 +43,9 @@ return {
       { "<leader>gh", "<cmd>DiffviewFileHistory<CR>", desc = "Diffview: Repo History" },
       { "<leader>gf", "<cmd>DiffviewFileHistory %<CR>", desc = "Diffview: Current File History" },
 
+      { "<leader>m", group = "markdown" },
+      { "<leader>md", "<cmd>RenderMarkdown toggle<CR>", desc = "Toggle render-markdown" },
+
       { "<leader>n", group = "neotree" },
       { "<leader>nt", "<cmd>Neotree toggle<CR>", desc = "Toggle Neo-tree" },
 
