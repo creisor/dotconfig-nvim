@@ -13,8 +13,8 @@
 local M = {}
 
 local themes = {
-  dark = "modus_vivendi",
-  light = "modus_operandi",
+  dark = "tokyonight-night",
+  light = "tokyonight-day",
 }
 
 local function apply()
