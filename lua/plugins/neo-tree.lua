@@ -21,11 +21,11 @@ return {
     local filesystem_commands = require("neo-tree.sources.filesystem.commands")
     require("neo-tree").setup({
       window = {
-        mappings = {
-          --["o"] = "open", -- make 'o' behave like <CR>
-          ["o"] = function(state) filesystem_commands.open(state) end,
-        },
-      },
+					mappings = {
+						--["o"] = "open", -- make 'o' behave like <CR>
+						["o"] = function(state) filesystem_commands.open(state) end,
+					},
+				},
     })
   end,
 }
